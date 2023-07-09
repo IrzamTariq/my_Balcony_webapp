@@ -5,10 +5,10 @@
   "license": "MIT",
   "author": "Colby Fayock <hello@colbyfayock.com>",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
     "export": "next build && next export",
-    "start": "next start"
+    "start": "node init && next start"
   },
   "repository": {
     "type": "git",
